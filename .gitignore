@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.cache/
+assets/
+models/
+data/
+runs/
+results/profile/
+results/**/logs/
+results/**/*.log
